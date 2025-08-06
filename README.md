@@ -45,7 +45,8 @@ This task focuses on building an interactive **Power BI dashboard** using e-comm
 
 ---
 ##Dashboard
-<img width="1675" height="926" alt="image" src="https://github.com/user-attachments/assets/3acc7e86-c3b9-43b3-88f9-b3e71fd4c698" /># Business Sales Dashboard from E-commerce Data
+<img width="1328" height="731" alt="image" src="https://github.com/user-attachments/assets/4b720782-185c-47d3-95b0-20cf363027f0" /> # Business Sales Dashboard from E-commerce Data
+
 
 ## 🛠 Tools & Skills Used
 - Power BI Desktop  
@@ -66,3 +67,4 @@ This task focuses on building an interactive **Power BI dashboard** using e-comm
 ## 👨‍💻 Completed By
 **Intern Name:** [ASWIN S]  
 **Cohort:** Future Interns – Data Science & Analytics  
+
